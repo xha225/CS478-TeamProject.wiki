@@ -1,3 +1,2 @@
-# A first-level heading
-## A second-level heading
-### A third-level heading
+# Meeting on Monday (09/18
+# Meeting on Wednesday (09/20)
